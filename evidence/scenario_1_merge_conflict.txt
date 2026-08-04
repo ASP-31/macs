@@ -1,0 +1,33 @@
+﻿Auto-merging helpers.py
+CONFLICT (content): Merge conflict in helpers.py
+Automatic merge failed; fix conflicts and then commit the result.
+On branch main
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   helpers.py
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	evidence/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+--- helpers.py with conflict markers ---
+"""
+Helper functions for calculation and formatting.
+"""
+
+<<<<<<< HEAD
+def calculate_total(numbers, penalty=0):
+    return sum(numbers) - penalty
+=======
+def calculate_total(numbers, bonus=5):
+    return sum(numbers) + bonus
+>>>>>>> feature/bonus-points
+
+def format_result(name, score):
+    return f"Student: {name} | Average Score: {score:.2f}"
+

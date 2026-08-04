@@ -1,0 +1,14 @@
+﻿commit ab869927e93fcfb63b79cecf5867c1972d33ef32
+Author: Arjun S Pai <asp31.2006@gmail.com>
+Date:   Tue Aug 4 12:01:26 2026 +0530
+
+    add config environment settings
+--- Committed Files ---
+commit ab869927e93fcfb63b79cecf5867c1972d33ef32
+Author: Arjun S Pai <asp31.2006@gmail.com>
+Date:   Tue Aug 4 12:01:26 2026 +0530
+
+    add config environment settings
+
+ config.env | 2 ++
+ 1 file changed, 2 insertions(+)
